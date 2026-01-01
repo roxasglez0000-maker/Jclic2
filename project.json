@@ -1,0 +1,43 @@
+{
+  "title": "integrative_project",
+  "author": "Oscar Donovan Mendoza Gonzalez (Estudiante)",
+  "date": "1/01/26",
+  "areaCodes": [
+    "tec",
+    "div"
+  ],
+  "areas": {
+    "es": "Tecnología, Diversos"
+  },
+  "levelCodes": [
+    "BTX"
+  ],
+  "levels": {
+    "es": "Bachillerato (16-18)"
+  },
+  "description": {
+    "es": "nothing"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "pin-resized.jpg",
+  "thumbnail": "pin-resized.jpg",
+  "mainFile": "integrative_project.jclic",
+  "activities": 1,
+  "mediaFiles": 3,
+  "totalSize": 162911,
+  "files": [
+    "fondopuzzle.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "integrative_project.jclic",
+    "integrative_project.jclic.js",
+    "pin-resized.jpg",
+    "project.json",
+    "puzzle-resized.jpg"
+  ]
+}

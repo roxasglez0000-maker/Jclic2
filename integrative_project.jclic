@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="integrative_project" version="0.1.3">
+ <settings>
+  <title>integrative_project</title>
+  <revision description="created" date="1/1/26" />
+  <author name="Oscar Donovan Mendoza Gonzalez" mail="roxasglez0000@gmail.com" rol="Estudiante" organization="ESEF" />
+  <description>
+   <p>nothing</p>
+  </description>
+  <descriptors area-codes="tec, div" level-codes="BTX" />
+  <cover file="pin-resized.jpg" />
+  <thumb file="pin-resized.jpg" />
+  <icon16 file="pin-resized.jpg" />
+  <icon72 file="pin-resized.jpg" />
+  <icon192 file="pin-resized.jpg" />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es">
+    <p>nothing</p>
+   </description>
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="puzzle" />
+ </sequence>
+ <activities>
+  <activity class="@puzzles.DoublePuzzle" name="puzzle" code="">
+   <description>
+    <p>Junta las piezas para ver una gran imagen</p>
+   </description>
+   <messages>
+    <cell type="initial">
+     <style />
+     <p>Un pequeño puzzle</p>
+    </cell>
+    <cell type="final">
+     <style />
+     <p>Perfecto!!!</p>
+    </cell>
+    <cell type="finalError">
+     <style />
+     <p>Se que puedes hacerlo mejor</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xC0C0C0">
+     <image name="Fondopuzzle.jpg" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" transparent="true" border="false">
+     <position x="0" y="0" />
+    </window>
+   </settings>
+   <cells rows="8" cols="4" border="true" image="puzzle-resized.jpg">
+    <style />
+    <shaper class="@Rectangular" cols="4" rows="8" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="Fondopuzzle.jpg" file="fondopuzzle.jpg" />
+  <media name="pin-resized.jpg" file="pin-resized.jpg" />
+  <media name="puzzle-resized.jpg" file="puzzle-resized.jpg" />
+ </mediaBag>
+</JClicProject>
+
